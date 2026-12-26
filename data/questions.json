@@ -1,0 +1,90 @@
+{
+ "keyword": [
+  {
+   "question": "When is a library rejected for low RNA integrity?",
+   "relevant": [
+    "sequencing-qc"
+   ]
+  },
+  {
+   "question": "How long are backups kept?",
+   "relevant": [
+    "data-backup"
+   ]
+  },
+  {
+   "question": "Who approves restoring a file?",
+   "relevant": [
+    "data-backup"
+   ]
+  },
+  {
+   "question": "What happens when consent is withdrawn?",
+   "relevant": [
+    "consent"
+   ]
+  },
+  {
+   "question": "How is database access requested?",
+   "relevant": [
+    "access-control"
+   ]
+  },
+  {
+   "question": "What should the on-call person do for a freezer alarm?",
+   "relevant": [
+    "incident-response"
+   ]
+  },
+  {
+   "question": "What is the report turnaround time?",
+   "relevant": [
+    "report-delivery"
+   ]
+  },
+  {
+   "question": "When can a pipeline change be released?",
+   "relevant": [
+    "pipeline-release"
+   ]
+  }
+ ],
+ "typos": [
+  {
+   "question": "libary qualty contrl",
+   "relevant": [
+    "sequencing-qc"
+   ]
+  },
+  {
+   "question": "authentification for new acounts",
+   "relevant": [
+    "access-control"
+   ]
+  },
+  {
+   "question": "withdrawl of concent",
+   "relevant": [
+    "consent"
+   ]
+  },
+  {
+   "question": "frezer temprature alarms",
+   "relevant": [
+    "incident-response"
+   ]
+  },
+  {
+   "question": "reproducable analysis piplines",
+   "relevant": [
+    "pipeline-release"
+   ]
+  },
+  {
+   "question": "barcodes for arriving tisue",
+   "relevant": [
+    "sample-intake"
+   ]
+  }
+ ]
+}

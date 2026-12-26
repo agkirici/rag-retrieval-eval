@@ -1,0 +1,34 @@
+[
+ {
+  "id": "sample-intake",
+  "text": "Every tissue sample receives a barcode on arrival. Technicians record the donor code, collection time and storage temperature. Samples that arrive above minus sixty degrees are quarantined and reviewed by the lab lead. Intake records are entered the same day."
+ },
+ {
+  "id": "sequencing-qc",
+  "text": "Sequencing libraries are checked before a run. A library fails quality control when the RNA integrity number is below seven or the concentration is too low. Failed libraries are prepared again from backup material. Each result is logged with the operator name."
+ },
+ {
+  "id": "data-backup",
+  "text": "Raw instrument files are copied to a second storage system every night. A checksum confirms that each copy matches the original. Backups are kept for seven years. Restoring a file requires a ticket approved by the data manager."
+ },
+ {
+  "id": "access-control",
+  "text": "New staff request database access through a form signed by their supervisor. Accounts use single sign-on with two factor authentication. Access is removed on the last day of employment. Permissions are reviewed every quarter."
+ },
+ {
+  "id": "incident-response",
+  "text": "If a freezer alarm sounds, the on-call person checks the temperature display and moves samples to the spare unit. The incident is written up within one business day. Root cause analysis identifies corrective actions."
+ },
+ {
+  "id": "consent",
+  "text": "Participants sign informed consent before any specimen is collected. They may withdraw at any time without giving a reason. Withdrawn samples are destroyed and the destruction is documented. Consent forms are stored separately from research data."
+ },
+ {
+  "id": "pipeline-release",
+  "text": "Analysis pipelines are versioned in git. A change is released only after tests pass and a second developer reviews the code. Each report records the pipeline version so results can be reproduced."
+ },
+ {
+  "id": "report-delivery",
+  "text": "Final reports are sent to the requesting investigator as a signed document. Turnaround is ten working days from sample intake. Amended reports state what changed and why."
+ }
+]
